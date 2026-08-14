@@ -5,6 +5,11 @@
   </a>
 </p>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=220&section=header&text=Hey,%20I'm%20Mayank%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20B.Tech%20CSE%20@%20IIIT%20Raichur&descAlignY=55&descSize=18" width="100%"/>
+   
+
+
+
 <h1 align="center">
   Hey, I'm <span style="color:#58A6FF;">Mayank</span> 👋
 </h1>
@@ -73,7 +78,7 @@
 |---|---|---|---|
 | **PankhAI** | Six-agent AI copilot built for NayePankh Foundation | Next.js, LLM Agents, Vercel | — |
 | **Swarm CEO** | Selected @ Microsoft Build AI Hackathon 2025 | React, Node.js, AI APIs | [Live](https://swarm-ceo.vercel.app) |
-| **CrowdBuddy** | Real-time app supporting 500+ concurrent users | Node.js, WebSockets, MongoDB | — |
+| **CrowdBuddy** | Real-time app supporting 500+ concurrent users | Node.js, WebSockets, MongoDB | [Live](https://crowdbuddy.vercel.app) |
 | **HAQMS** | Full-stack audit & fix for a hospital QMS | React, Node.js, PostgreSQL | — |
 | **LeadFlow** | Lead management & tracking tool | MERN Stack | — |
 | **StudyWire** | Built @ Anakin's Build-A-Thon hackathon | React, Node.js | — |
@@ -96,6 +101,10 @@
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mikeydebug&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=79C0FF&area=true&area_color=58A6FF&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=mikeydebug&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="65%"/>
 </p>
 
 <h3 align="center">🏆 Trophies</h3>
@@ -133,6 +142,8 @@
 </a>
 </p>
 
+
 <p align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=120&section=footer"/>
 </p>
+<img src="./art/divider.png" width="100%"/>
