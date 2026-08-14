@@ -10,9 +10,7 @@
 
 
 
-<h1 align="center">
-  Hey, I'm <span style="color:#58A6FF;">Mayank</span> 👋
-</h1>
+
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;AI+Copilot+Builder;TEDxIIITR+Organizer;Turning+Ideas+Into+Shipped+Products"/>
